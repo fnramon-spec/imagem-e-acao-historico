@@ -29,7 +29,7 @@ test("valida limites inclusivos de duração", () => {
 
 test("normaliza código válido e rejeita caracteres ambíguos ou tamanho incorreto", () => {
   assert.equal(normalizeRoomCode(" abcd23 "), "ABCD23");
-  for (const value of ["ABCDE","ABCDEF","ABC0EF","ABC1EF",null]) {
+  for (const value of ["ABCDE","ABC!EF","ABC0EF","ABC1EF",null]) {
     assert.equal(errorCode(()=>normalizeRoomCode(value)), "invalid-argument");
   }
 });
