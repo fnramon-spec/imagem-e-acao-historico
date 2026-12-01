@@ -12,7 +12,7 @@ Esta pasta contém a primeira camada de backend confiável do Imagem & Ação Hi
 ## Operações implementadas
 
 ### `createRoom`
-Exige usuário autenticado. Valida título, tempo (30–300 segundos) e de 2 a 8 equipes. Gera código de seis caracteres e cria atomicamente a estrutura inicial:
+Exige conta previamente autorizada com custom claim `admin: true` e e-mail verificado. Valida título, tempo (30–300 segundos) e de 2 a 8 equipes. Gera código de seis caracteres e cria atomicamente a estrutura inicial:
 
 - `rooms/{codigo}/meta`
 - `rooms/{codigo}/public`
@@ -21,7 +21,7 @@ Exige usuário autenticado. Valida título, tempo (30–300 segundos) e de 2 a 8
 A operação não recebe nem retorna cartas.
 
 ### `claimPlayerSeat`
-Exige usuário autenticado, valida o código e reserva atomicamente a única vaga de representante. O professor que criou a sala não pode ocupar essa vaga.
+Exige usuário autenticado (inclusive representante anônimo, conforme configuração futura), valida o código e reserva atomicamente a única vaga de representante. O professor que criou a sala não pode ocupar essa vaga.
 
 ### `checkAdminAccess`
 Verifica a custom claim `admin: true` e o e-mail verificado. Não cria usuários, não atribui claims e não eleva privilégios.
