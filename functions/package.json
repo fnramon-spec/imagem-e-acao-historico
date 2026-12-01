@@ -9,7 +9,7 @@
     "build": "tsc",
     "build:watch": "tsc --watch",
     "lint": "tsc --noEmit",
-    "test": "npm run build && node --test test/*.test.mjs",
+    "test": "npm run build && node --test test/validation.test.mjs",
     "test:integration": "node --test test/integration.test.mjs"
   },
   "dependencies": {
