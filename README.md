@@ -49,9 +49,17 @@ O jogo depende de um projeto Firebase com:
 
 A configuração web do Firebase presente no HTML identifica o projeto cliente; ela não substitui regras de segurança. Não publique chaves privadas, arquivos de conta de serviço, tokens ou credenciais administrativas. As regras do banco devem ser revisadas antes de qualquer ampliação do acesso.
 
+## Banco de cartas (etapa de organização)
+
+O arquivo `data/cards.json` contém uma cópia estruturada das 120 cartas que estavam embutidas no HTML. A extração foi validada: são 120 registros e cada um mantém os campos originais (`id`, `answer`, `category`, `level`, `points`, `theme`, `explanation` e `drawing`).
+
+**Importante:** nesta etapa, o jogo ainda lê as cartas da constante embutida em `index.html`. O JSON é uma fonte organizada para a próxima etapa de migração; ainda não foi conectado ao jogo em execução. Isso evita alterar o comportamento da versão funcional antes de testar a leitura externa.
+
+Os oito temas encontrados no banco original foram preservados sem renomeação: História Antiga, História Contemporânea, História Geral, História Medieval, História Moderna, História da África, História de Mato Grosso e História do Brasil.
+
 ## Organização planejada
 
-A próxima evolução prevista é separar o banco de cartas do HTML e construir uma área administrativa para cadastrar, editar, ativar/desativar e importar cartas, preservando as 120 cartas existentes. Essa funcionalidade ainda não faz parte desta versão-base.
+A próxima evolução é conectar o jogo ao arquivo JSON e testar a seleção de cartas, filtros e sorteios. Depois disso, será construída uma área administrativa para cadastrar, editar, ativar/desativar e importar cartas, preservando as 120 cartas existentes. A área administrativa ainda não faz parte desta versão.
 
 ## Estado da migração
 
