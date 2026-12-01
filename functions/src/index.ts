@@ -36,8 +36,11 @@ function normalizeTeams(value: unknown): Team[] {
   if (!Array.isArray(value) || value.length < 2 || value.length > 8) {
     throw new HttpsError("invalid-argument", "Informe de 2 a 8 equipes.");
   }
-  return value.map((item, index) => {
-    const name = typeof item?.name === "string" ? item.name.trim().slice(0, 32) : "";
+  return value.map((item: unknown, index: number) => {
+    const record = item !== null && typeof item === "object"
+      ? item as Record<string, unknown>
+      : {};
+    const name = typeof record.name === "string" ? record.name.trim().slice(0, 32) : "";
     if (!name) throw new HttpsError("invalid-argument", `Nome inválido para a equipe ${index + 1}.`);
     return { name, score: 0 };
   });
