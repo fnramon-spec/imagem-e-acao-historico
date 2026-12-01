@@ -82,3 +82,6 @@ Publicar no GitHub não atualiza automaticamente o Firebase Hosting. O deploy de
 3. Construir painel para cadastrar, editar, ativar/desativar e importar cartas;
 4. Revisar regras e fluxo de dados para proteger respostas antes de uma rodada;
 5. Só então avaliar a integração e publicação na versão principal.
+## Arquitetura e segurança
+
+A proposta de arquitetura do painel administrativo, do modelo de dados e das regras de acesso está documentada em [docs/arquitetura-seguranca.md](docs/arquitetura-seguranca.md). É uma especificação para homologação; ainda não foi aplicada ao Firebase.
