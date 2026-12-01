@@ -1,11 +1,15 @@
 import test, { before, after } from "node:test";
 import assert from "node:assert/strict";
+import { initializeApp } from "firebase-admin/app";
+import { getAuth } from "firebase-admin/auth";
 
 const projectId = process.env.GCLOUD_PROJECT || "demo-imagem-acao-historico";
 const region = "us-central1";
 const functionsBase = `http://127.0.0.1:5001/${projectId}/${region}`;
 const authBase = "http://127.0.0.1:9099/identitytoolkit.googleapis.com/v1";
-const databaseBase = `http://127.0.0.1:9000/?ns=${projectId}`;
+process.env.FIREBASE_AUTH_EMULATOR_HOST = "127.0.0.1:9099";
+const adminApp = initializeApp({ projectId }, "integration-tests");
+const adminAuth = getAuth(adminApp);
 
 async function authRequest(path, body) {
   const response = await fetch(`${authBase}/${path}?key=fake-api-key`, {
@@ -26,12 +30,8 @@ async function createUser(email) {
 }
 
 async function setClaims(user, claims) {
-  await authRequest("accounts:update", {
-    idToken: user.idToken,
-    emailVerified: true,
-    customAttributes: JSON.stringify(claims),
-    returnSecureToken: true
-  });
+  await adminAuth.updateUser(user.localId, { emailVerified: true });
+  await adminAuth.setCustomUserClaims(user.localId, claims);
   return authRequest("accounts:signInWithPassword", {
     email: user.email, password: "test-password-123", returnSecureToken: true
   });
