@@ -2,65 +2,83 @@
 
 Jogo educativo de História para atividades colaborativas em sala de aula, pensado para uso no Ensino Médio.
 
-## Versão atual
+## Versão em desenvolvimento
 
-A versão-base do jogo está em `index.html`. Ela mantém a identidade visual de inspiração histórica e inclui:
+A branch `develop` contém a migração do banco de cartas para um arquivo JSON externo. A branch `main` e a cópia de segurança permanecem preservadas.
+
+## Funcionalidades existentes
 
 - Configuração de partidas e equipes;
-- Tela do professor/TV e área secreta do representante no celular;
+- Tela do professor/TV e área do representante no celular;
 - Sincronização entre dispositivos usando Firebase Realtime Database;
 - Autenticação anônima do Firebase;
 - Temporizador, pontuação e sorteio de desafios;
-- Banco inicial de 120 cartas, com níveis Fácil e Médio;
-- Filtros por conteúdo histórico.
+- Filtros por conteúdo histórico e dificuldade;
+- Banco inicial de 120 cartas.
 
-## Tecnologias
+## Estrutura do projeto
 
-- HTML, CSS e JavaScript (módulo ES);
-- Firebase Authentication;
-- Firebase Realtime Database;
-- Firebase Hosting (para publicação).
+```text
+/
+├── index.html
+├── data/
+│   └── cards.json
+└── README.md
+```
 
-## Executar localmente
+## Banco de cartas
 
-Como o arquivo usa módulos JavaScript e os SDKs do Firebase, abra o projeto por um servidor HTTP local — não pelo protocolo `file://`.
+O jogo agora carrega as cartas de `data/cards.json` por meio de `fetch()`, em vez de manter os 120 registros duplicados dentro do HTML. A página valida a resposta HTTP, a estrutura de lista e a presença dos oito campos originais antes de habilitar a partida.
 
-Com o Firebase CLI instalado e o projeto Firebase selecionado:
+Campos preservados: `id`, `answer`, `category`, `level`, `points`, `theme`, `explanation` e `drawing`.
+
+Os oito temas originais permanecem sem renomeação:
+- História Antiga
+- História Contemporânea
+- História Geral
+- História Medieval
+- História Moderna
+- História da África
+- História de Mato Grosso
+- História do Brasil
+
+Se o JSON não carregar ou estiver inválido, a interface informa o problema e impede a criação da sala. Isso evita iniciar uma partida com banco vazio ou incompleto.
+
+**Nota de segurança:** o banco JSON é um arquivo público necessário ao carregamento do jogo. Portanto, qualquer pessoa que consiga acessar o site também poderá consultar as respostas do banco. A separação entre tela pública e tela do representante é uma proteção de interface/sincronização, não uma barreira de confidencialidade contra quem inspeciona os arquivos públicos. Para uso competitivo com sigilo real, será necessário migrar a seleção e entrega das cartas para uma arquitetura autenticada no servidor, acompanhada de regras Firebase adequadas.
+
+## Executar e testar localmente
+
+Não abra o HTML diretamente por `file://`; a leitura do JSON exige servidor HTTP.
+
+Com Node.js instalado, uma opção simples é iniciar um servidor estático na pasta do projeto:
+
+```powershell
+npx http-server . -p 8080
+```
+
+Depois, abra `http://localhost:8080`.
+
+Para testar com o Firebase Emulator Suite, configure os emuladores e execute:
 
 ```powershell
 firebase emulators:start
 ```
 
-Ou, para publicar no Firebase Hosting depois de conferir as configurações locais:
+## Firebase e publicação
 
-```powershell
-firebase deploy --only hosting
-```
+O jogo depende de:
+1. Firebase Authentication com o provedor **Anonymous** habilitado;
+2. Realtime Database;
+3. Regras de segurança que separem os dados públicos da sala dos dados privados do desafio.
 
-**Atenção:** publicar no GitHub não publica nem altera automaticamente o site do Firebase. Faça o deploy somente quando quiser atualizar o site.
+A configuração web do Firebase identifica o projeto cliente; ela não substitui regras de segurança. Não publique chaves privadas, arquivos de conta de serviço, tokens ou credenciais administrativas.
 
-## Configuração Firebase
+Publicar no GitHub não atualiza automaticamente o Firebase Hosting. O deploy deve ser feito separadamente e somente após os testes e autorização.
 
-O jogo depende de um projeto Firebase com:
+## Próximas etapas planejadas
 
-1. Authentication com o provedor **Anonymous** habilitado;
-2. Realtime Database criado e configurado;
-3. Regras de segurança adequadas para separar os dados públicos da sala dos dados privados do desafio.
-
-A configuração web do Firebase presente no HTML identifica o projeto cliente; ela não substitui regras de segurança. Não publique chaves privadas, arquivos de conta de serviço, tokens ou credenciais administrativas. As regras do banco devem ser revisadas antes de qualquer ampliação do acesso.
-
-## Banco de cartas (etapa de organização)
-
-O arquivo `data/cards.json` contém uma cópia estruturada das 120 cartas que estavam embutidas no HTML. A extração foi validada: são 120 registros e cada um mantém os campos originais (`id`, `answer`, `category`, `level`, `points`, `theme`, `explanation` e `drawing`).
-
-**Importante:** nesta etapa, o jogo ainda lê as cartas da constante embutida em `index.html`. O JSON é uma fonte organizada para a próxima etapa de migração; ainda não foi conectado ao jogo em execução. Isso evita alterar o comportamento da versão funcional antes de testar a leitura externa.
-
-Os oito temas encontrados no banco original foram preservados sem renomeação: História Antiga, História Contemporânea, História Geral, História Medieval, História Moderna, História da África, História de Mato Grosso e História do Brasil.
-
-## Organização planejada
-
-A próxima evolução é conectar o jogo ao arquivo JSON e testar a seleção de cartas, filtros e sorteios. Depois disso, será construída uma área administrativa para cadastrar, editar, ativar/desativar e importar cartas, preservando as 120 cartas existentes. A área administrativa ainda não faz parte desta versão.
-
-## Estado da migração
-
-Este repositório mantém o código-fonte versionado. O Firebase Hosting continua sendo o ambiente de publicação do jogo; alterações no GitHub não são implantadas automaticamente.
+1. Validar a migração do JSON em ambiente local e no ambiente de homologação;
+2. Definir arquitetura de administração e autenticação de professores;
+3. Construir painel para cadastrar, editar, ativar/desativar e importar cartas;
+4. Revisar regras e fluxo de dados para proteger respostas antes de uma rodada;
+5. Só então avaliar a integração e publicação na versão principal.
