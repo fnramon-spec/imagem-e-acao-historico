@@ -4,7 +4,10 @@ import { getDatabase, ServerValue } from "firebase-admin/database";
 import { HttpsError, onCall, type CallableRequest } from "firebase-functions/v2/https";
 import { normalizeRoomCode, normalizeTeams, validateSeconds } from "./validation.js";
 
-initializeApp();
+initializeApp({
+  databaseURL: process.env.DATABASE_URL
+    ?? `https://${process.env.GCLOUD_PROJECT ?? "demo-imagem-acao-historico"}-default-rtdb.firebaseio.com`
+});
 const db = getDatabase();
 
 type Team = { name: string; score: number };
