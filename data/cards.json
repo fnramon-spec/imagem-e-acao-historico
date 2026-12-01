@@ -1,0 +1,1202 @@
+[
+  {
+    "id": 1,
+    "answer": "Cleópatra",
+    "category": "Personagem histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Antiga",
+    "explanation": "Rainha do Egito ptolomaico, ligada às disputas políticas do Mediterrâneo no século I a.C.",
+    "drawing": "Coroa egípcia, trono e cobra."
+  },
+  {
+    "id": 2,
+    "answer": "Júlio César",
+    "category": "Personagem histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Antiga",
+    "explanation": "General e político romano cuja ascensão marcou a crise da República Romana.",
+    "drawing": "Toga, louros e pergaminho."
+  },
+  {
+    "id": 3,
+    "answer": "Alexandre, o Grande",
+    "category": "Personagem histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Antiga",
+    "explanation": "Rei da Macedônia que conquistou vastos territórios e difundiu elementos da cultura helenística.",
+    "drawing": "Capacete, cavalo e mapa."
+  },
+  {
+    "id": 4,
+    "answer": "Dom Pedro I",
+    "category": "Personagem histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História do Brasil",
+    "explanation": "Príncipe português que proclamou a Independência do Brasil em 1822 e se tornou seu primeiro imperador.",
+    "drawing": "Coroa, espada e grito da independência."
+  },
+  {
+    "id": 5,
+    "answer": "Zumbi dos Palmares",
+    "category": "Personagem histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História do Brasil",
+    "explanation": "Liderança do Quilombo dos Palmares e símbolo da resistência à escravidão.",
+    "drawing": "Quilombo, mata e figura de liderança."
+  },
+  {
+    "id": 6,
+    "answer": "Getúlio Vargas",
+    "category": "Personagem histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História do Brasil",
+    "explanation": "Presidente brasileiro associado à Revolução de 1930, ao Estado Novo e à legislação trabalhista.",
+    "drawing": "Faixa presidencial e carteira de trabalho."
+  },
+  {
+    "id": 7,
+    "answer": "Napoleão Bonaparte",
+    "category": "Personagem histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Moderna",
+    "explanation": "Líder militar francês que chegou ao poder após a Revolução Francesa e tornou-se imperador.",
+    "drawing": "Chapéu bicorne e mão no casaco."
+  },
+  {
+    "id": 8,
+    "answer": "Martin Luther King Jr.",
+    "category": "Personagem histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Contemporânea",
+    "explanation": "Pastor e ativista dos Estados Unidos que liderou ações importantes pelos direitos civis e contra a segregação racial.",
+    "drawing": "Microfone, multidão e cartaz por igualdade."
+  },
+  {
+    "id": 9,
+    "answer": "Nelson Mandela",
+    "category": "Personagem histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História da África",
+    "explanation": "Líder sul-africano na luta contra o apartheid e primeiro presidente negro da África do Sul democrática.",
+    "drawing": "Cela, corrente quebrada e urna."
+  },
+  {
+    "id": 10,
+    "answer": "Mahatma Gandhi",
+    "category": "Personagem histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Contemporânea",
+    "explanation": "Liderança da luta pela independência da Índia por meio da resistência não violenta.",
+    "drawing": "Roda de fiar e caminhada."
+  },
+  {
+    "id": 11,
+    "answer": "Dandara dos Palmares",
+    "category": "Personagem histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História do Brasil",
+    "explanation": "Figura associada à resistência e à defesa do Quilombo dos Palmares; detalhes biográficos são objeto de debate historiográfico.",
+    "drawing": "Quilombo, escudo e mata."
+  },
+  {
+    "id": 12,
+    "answer": "Tiradentes",
+    "category": "Personagem histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História do Brasil",
+    "explanation": "Participante da Inconfidência Mineira, movimento de contestação ao domínio colonial português.",
+    "drawing": "Forca, corda e símbolo da mineração."
+  },
+  {
+    "id": 13,
+    "answer": "Anita Garibaldi",
+    "category": "Personagem histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História do Brasil",
+    "explanation": "Participou de conflitos ligados à Revolução Farroupilha e às lutas de Giuseppe Garibaldi na América e na Europa.",
+    "drawing": "Cavalo, espada e bandeira."
+  },
+  {
+    "id": 14,
+    "answer": "Maria Quitéria",
+    "category": "Personagem histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História do Brasil",
+    "explanation": "Combateu nas guerras de Independência na Bahia, incorporando-se às tropas disfarçada de homem.",
+    "drawing": "Farda, espada e bandeira do Brasil."
+  },
+  {
+    "id": 15,
+    "answer": "Toussaint Louverture",
+    "category": "Personagem histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Geral",
+    "explanation": "Liderança central da Revolução Haitiana, processo revolucionário de pessoas escravizadas e libertas em Saint-Domingue.",
+    "drawing": "Correntes rompidas e bandeira haitiana."
+  },
+  {
+    "id": 16,
+    "answer": "Rainha Nzinga",
+    "category": "Personagem histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História da África",
+    "explanation": "Soberana de Ndongo e Matamba, conhecida por sua diplomacia e resistência à expansão portuguesa na África centro-ocidental.",
+    "drawing": "Trono, coroa e negociação."
+  },
+  {
+    "id": 17,
+    "answer": "Mansa Musa",
+    "category": "Personagem histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História da África",
+    "explanation": "Imperador do Mali no século XIV, lembrado pela riqueza do império e pela peregrinação a Meca.",
+    "drawing": "Coroa, ouro e caravana."
+  },
+  {
+    "id": 18,
+    "answer": "Joana d’Arc",
+    "category": "Personagem histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Medieval",
+    "explanation": "Jovem francesa que participou da Guerra dos Cem Anos e foi transformada em símbolo nacional e religioso.",
+    "drawing": "Armadura, estandarte e cavalo."
+  },
+  {
+    "id": 19,
+    "answer": "Martinho Lutero",
+    "category": "Personagem histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Moderna",
+    "explanation": "Teólogo cuja crítica à Igreja Católica impulsionou a Reforma Protestante no século XVI.",
+    "drawing": "Martelo, porta de igreja e Bíblia."
+  },
+  {
+    "id": 20,
+    "answer": "Simón Bolívar",
+    "category": "Personagem histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Contemporânea",
+    "explanation": "Liderança das independências de vários territórios da América espanhola.",
+    "drawing": "Cavalo, espada e mapa da América do Sul."
+  },
+  {
+    "id": 21,
+    "answer": "Independência do Brasil",
+    "category": "Acontecimento histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História do Brasil",
+    "explanation": "Rompimento político com Portugal proclamado em 7 de setembro de 1822.",
+    "drawing": "Grito às margens de um riacho e bandeira."
+  },
+  {
+    "id": 22,
+    "answer": "Abolição da escravidão no Brasil",
+    "category": "Acontecimento histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História do Brasil",
+    "explanation": "A Lei Áurea, assinada em 13 de maio de 1888, extinguiu juridicamente a escravidão no Brasil, sem garantir igualdade social.",
+    "drawing": "Documento assinado e correntes quebradas."
+  },
+  {
+    "id": 23,
+    "answer": "Proclamação da República",
+    "category": "Acontecimento histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História do Brasil",
+    "explanation": "Em 15 de novembro de 1889, um golpe político-militar encerrou a monarquia e instaurou a República.",
+    "drawing": "Bandeira republicana e quartel."
+  },
+  {
+    "id": 24,
+    "answer": "Revolução Francesa",
+    "category": "Acontecimento histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Moderna",
+    "explanation": "Processo iniciado em 1789 que derrubou estruturas do Antigo Regime e transformou a política francesa.",
+    "drawing": "Bastilha, povo e bandeira tricolor."
+  },
+  {
+    "id": 25,
+    "answer": "Chegada dos portugueses à América",
+    "category": "Acontecimento histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História do Brasil",
+    "explanation": "A expedição de Pedro Álvares Cabral chegou ao litoral do atual Brasil em abril de 1500.",
+    "drawing": "Caravelas e litoral."
+  },
+  {
+    "id": 26,
+    "answer": "Queda do Muro de Berlim",
+    "category": "Acontecimento histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Contemporânea",
+    "explanation": "A abertura do muro em novembro de 1989 simbolizou a crise dos regimes socialistas do Leste Europeu e da Guerra Fria.",
+    "drawing": "Muro sendo derrubado."
+  },
+  {
+    "id": 27,
+    "answer": "Construção das pirâmides de Gizé",
+    "category": "Acontecimento histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Antiga",
+    "explanation": "Grandes monumentos funerários construídos no Egito durante o Reino Antigo.",
+    "drawing": "Pirâmides, blocos e trabalhadores."
+  },
+  {
+    "id": 28,
+    "answer": "Jogos Olímpicos da Antiguidade",
+    "category": "Acontecimento histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Antiga",
+    "explanation": "Competições esportivas realizadas em Olímpia, na Grécia, em homenagem a Zeus.",
+    "drawing": "Tocha, pista e coroa de louros."
+  },
+  {
+    "id": 29,
+    "answer": "Primeira viagem de Colombo",
+    "category": "Acontecimento histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Moderna",
+    "explanation": "Expedição de 1492 que conectou a Europa à América em um processo de expansão marítima e conquista.",
+    "drawing": "Navios e mapa do Atlântico."
+  },
+  {
+    "id": 30,
+    "answer": "Revolução Industrial",
+    "category": "Acontecimento histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Moderna",
+    "explanation": "Transformação da produção iniciada na Inglaterra no século XVIII, marcada pela mecanização e pelo sistema fabril.",
+    "drawing": "Fábrica, chaminés e máquina a vapor."
+  },
+  {
+    "id": 31,
+    "answer": "Inconfidência Mineira",
+    "category": "Acontecimento histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História do Brasil",
+    "explanation": "Conspiração de setores da elite de Minas Gerais contra a cobrança fiscal portuguesa, desarticulada em 1789.",
+    "drawing": "Minas, impostos e reunião secreta."
+  },
+  {
+    "id": 32,
+    "answer": "Revolta dos Malês",
+    "category": "Acontecimento histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História do Brasil",
+    "explanation": "Levante de africanos muçulmanos e outros escravizados em Salvador, em 1835.",
+    "drawing": "Salvador, livros e símbolos islâmicos."
+  },
+  {
+    "id": 33,
+    "answer": "Guerra do Paraguai",
+    "category": "Acontecimento histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História do Brasil",
+    "explanation": "Conflito entre Paraguai e a Tríplice Aliança, formada por Brasil, Argentina e Uruguai, entre 1864 e 1870.",
+    "drawing": "Uniformes, canhões e mapa do Prata."
+  },
+  {
+    "id": 34,
+    "answer": "Revolução Haitiana",
+    "category": "Acontecimento histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Geral",
+    "explanation": "Revolução iniciada em 1791 que levou à independência do Haiti em 1804 e à formação de um Estado livre da escravidão.",
+    "drawing": "Correntes rompidas e bandeira do Haiti."
+  },
+  {
+    "id": 35,
+    "answer": "Reforma Protestante",
+    "category": "Acontecimento histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Moderna",
+    "explanation": "Movimentos religiosos do século XVI que romperam a unidade da cristandade ocidental.",
+    "drawing": "Igreja, Bíblia e documento."
+  },
+  {
+    "id": 36,
+    "answer": "Expansão marítima europeia",
+    "category": "Acontecimento histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Moderna",
+    "explanation": "Viagens oceânicas europeias dos séculos XV e XVI, relacionadas ao comércio, à conquista e à colonização.",
+    "drawing": "Caravela, bússola e mapa."
+  },
+  {
+    "id": 37,
+    "answer": "Independência de Gana",
+    "category": "Acontecimento histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História da África",
+    "explanation": "Em 1957, a Costa do Ouro tornou-se Gana independente, marco importante das independências africanas.",
+    "drawing": "Bandeira de Gana e quebra de corrente colonial."
+  },
+  {
+    "id": 38,
+    "answer": "Partilha da África",
+    "category": "Acontecimento histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História da África",
+    "explanation": "Processo de ocupação e divisão colonial do continente por potências europeias, intensificado no fim do século XIX.",
+    "drawing": "Mapa africano dividido por linhas."
+  },
+  {
+    "id": 39,
+    "answer": "Diretas Já",
+    "category": "Acontecimento histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História do Brasil",
+    "explanation": "Movimento político de 1983–1984 que mobilizou a sociedade brasileira pela realização de eleições diretas para presidente.",
+    "drawing": "Multidão, cartazes e urna."
+  },
+  {
+    "id": 40,
+    "answer": "Marcha sobre Roma",
+    "category": "Acontecimento histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Contemporânea",
+    "explanation": "Mobilização fascista de 1922 que contribuiu para a chegada de Mussolini ao governo italiano.",
+    "drawing": "Marcha, bandeiras e edifícios."
+  },
+  {
+    "id": 41,
+    "answer": "Egípcios antigos",
+    "category": "Civilização ou sociedade",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Antiga",
+    "explanation": "Sociedade do nordeste africano organizada em torno do rio Nilo, com Estado centralizado e escrita hieroglífica.",
+    "drawing": "Rio Nilo, pirâmide e faraó."
+  },
+  {
+    "id": 42,
+    "answer": "Gregos antigos",
+    "category": "Civilização ou sociedade",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Antiga",
+    "explanation": "Povos organizados em cidades-Estado, como Atenas e Esparta, com grande diversidade política e cultural.",
+    "drawing": "Templo, coluna e teatro."
+  },
+  {
+    "id": 43,
+    "answer": "Romanos",
+    "category": "Civilização ou sociedade",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Antiga",
+    "explanation": "Sociedade que construiu um vasto império em torno do Mediterrâneo e deixou importantes heranças jurídicas e culturais.",
+    "drawing": "Coliseu, estrada e águia."
+  },
+  {
+    "id": 44,
+    "answer": "Maias",
+    "category": "Civilização ou sociedade",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Antiga",
+    "explanation": "Sociedades mesoamericanas com cidades, escrita, calendários e conhecimentos matemáticos e astronômicos.",
+    "drawing": "Pirâmide escalonada e calendário."
+  },
+  {
+    "id": 45,
+    "answer": "Astecas",
+    "category": "Civilização ou sociedade",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Antiga",
+    "explanation": "Poderosa sociedade mesoamericana cuja capital era Tenochtitlán, no atual México.",
+    "drawing": "Templo, lago e chinampas."
+  },
+  {
+    "id": 46,
+    "answer": "Incas",
+    "category": "Civilização ou sociedade",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Antiga",
+    "explanation": "Império andino com capital em Cusco, extensa rede de estradas e administração baseada em diferentes formas de trabalho.",
+    "drawing": "Andes, terraços agrícolas e quipu."
+  },
+  {
+    "id": 47,
+    "answer": "Vikings",
+    "category": "Civilização ou sociedade",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Medieval",
+    "explanation": "Povos escandinavos que navegaram, comerciaram, guerrearam e colonizaram regiões entre os séculos VIII e XI.",
+    "drawing": "Navio longo e capacete."
+  },
+  {
+    "id": 48,
+    "answer": "Samurais do Japão",
+    "category": "Civilização ou sociedade",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Medieval",
+    "explanation": "Guerreiros ligados à classe militar japonesa e a relações de serviço e poder senhorial.",
+    "drawing": "Katana, armadura e estandarte."
+  },
+  {
+    "id": 49,
+    "answer": "Povos Tupi",
+    "category": "Civilização ou sociedade",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História do Brasil",
+    "explanation": "Conjunto diverso de povos indígenas com línguas do tronco tupi, presentes em extensas áreas da América do Sul.",
+    "drawing": "Aldeia, canoa e roça."
+  },
+  {
+    "id": 50,
+    "answer": "Quilombolas de Palmares",
+    "category": "Civilização ou sociedade",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História do Brasil",
+    "explanation": "Comunidades de resistência formadas por pessoas que escapavam da escravidão e por outros grupos, organizadas na região da Serra da Barriga.",
+    "drawing": "Mocambo, paliçada e roça."
+  },
+  {
+    "id": 51,
+    "answer": "Reino de Gana",
+    "category": "Civilização ou sociedade",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História da África",
+    "explanation": "Estado da África Ocidental que prosperou com o comércio transaariano, especialmente de ouro e sal.",
+    "drawing": "Caravana, ouro e sal."
+  },
+  {
+    "id": 52,
+    "answer": "Império do Mali",
+    "category": "Civilização ou sociedade",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História da África",
+    "explanation": "Estado da África Ocidental que se destacou pelo comércio, pela riqueza e por centros de saber como Tombuctu.",
+    "drawing": "Caravana de camelos, ouro e manuscritos."
+  },
+  {
+    "id": 53,
+    "answer": "Reino do Congo",
+    "category": "Civilização ou sociedade",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História da África",
+    "explanation": "Estado centro-africano que estabeleceu relações diplomáticas e comerciais com portugueses a partir do fim do século XV.",
+    "drawing": "Corte real, rio Congo e navios."
+  },
+  {
+    "id": 54,
+    "answer": "Grande Zimbábue",
+    "category": "Civilização ou sociedade",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História da África",
+    "explanation": "Centro urbano e político da África Austral, associado a redes comerciais regionais e de longa distância.",
+    "drawing": "Muros de pedra e torre."
+  },
+  {
+    "id": 55,
+    "answer": "Civilização minoica",
+    "category": "Civilização ou sociedade",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Antiga",
+    "explanation": "Sociedade da ilha de Creta, conhecida por palácios como Cnossos e redes marítimas no Egeu.",
+    "drawing": "Palácio, touro e mar."
+  },
+  {
+    "id": 56,
+    "answer": "Fenícios",
+    "category": "Civilização ou sociedade",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Antiga",
+    "explanation": "Povos comerciantes do Mediterrâneo oriental, conhecidos por redes marítimas e pela difusão de um alfabeto consonantal.",
+    "drawing": "Navio, ânfora e letras."
+  },
+  {
+    "id": 57,
+    "answer": "Persas aquemênidas",
+    "category": "Civilização ou sociedade",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Antiga",
+    "explanation": "Império que governou vastos territórios da Ásia Ocidental, com satrapias e redes de comunicação.",
+    "drawing": "Estrada real, cavalo e palácio."
+  },
+  {
+    "id": 58,
+    "answer": "Bizantinos",
+    "category": "Civilização ou sociedade",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Medieval",
+    "explanation": "Habitantes do Império Romano do Oriente, com capital em Constantinopla e tradição cristã ortodoxa.",
+    "drawing": "Cúpula de Santa Sofia e mosaico."
+  },
+  {
+    "id": 59,
+    "answer": "Astecas e chinampas",
+    "category": "Civilização ou sociedade",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Antiga",
+    "explanation": "A agricultura em ilhas artificiais e áreas lacustres sustentava parte da população de Tenochtitlán.",
+    "drawing": "Canteiros sobre lago e canais."
+  },
+  {
+    "id": 60,
+    "answer": "Sociedades guarani",
+    "category": "Civilização ou sociedade",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História do Brasil",
+    "explanation": "Povos indígenas diversos, com línguas guarani e formas próprias de organização, mobilidade e relação com o território.",
+    "drawing": "Aldeia, roça e rede de caminhos."
+  },
+  {
+    "id": 61,
+    "answer": "Papiro",
+    "category": "Objeto ou elemento histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Antiga",
+    "explanation": "Suporte de escrita produzido a partir de uma planta abundante no vale do Nilo.",
+    "drawing": "Rolo de folha com escrita."
+  },
+  {
+    "id": 62,
+    "answer": "Espada romana",
+    "category": "Objeto ou elemento histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Antiga",
+    "explanation": "Arma utilizada por soldados romanos, entre outros equipamentos militares.",
+    "drawing": "Espada curta e escudo."
+  },
+  {
+    "id": 63,
+    "answer": "Caravela",
+    "category": "Objeto ou elemento histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Moderna",
+    "explanation": "Embarcação à vela usada por navegadores ibéricos durante a expansão marítima.",
+    "drawing": "Navio com velas triangulares."
+  },
+  {
+    "id": 64,
+    "answer": "Ampulheta",
+    "category": "Objeto ou elemento histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Medieval",
+    "explanation": "Instrumento que mede intervalos de tempo pela passagem de areia entre recipientes.",
+    "drawing": "Dois bulbos de vidro e areia."
+  },
+  {
+    "id": 65,
+    "answer": "Armadura medieval",
+    "category": "Objeto ou elemento histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Medieval",
+    "explanation": "Conjunto de peças de proteção usadas por combatentes, especialmente cavaleiros.",
+    "drawing": "Elmo, peitoral e escudo."
+  },
+  {
+    "id": 66,
+    "answer": "Máquina a vapor",
+    "category": "Objeto ou elemento histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Moderna",
+    "explanation": "Tecnologia aperfeiçoada no século XVIII e aplicada à indústria e aos transportes.",
+    "drawing": "Pistão, engrenagens e vapor."
+  },
+  {
+    "id": 67,
+    "answer": "Locomotiva a vapor",
+    "category": "Objeto ou elemento histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Moderna",
+    "explanation": "Veículo ferroviário movido por vapor, importante para a expansão dos transportes no século XIX.",
+    "drawing": "Trem com chaminé."
+  },
+  {
+    "id": 68,
+    "answer": "Telefone antigo",
+    "category": "Objeto ou elemento histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Contemporânea",
+    "explanation": "Aparelho que transformou a comunicação a distância a partir do fim do século XIX.",
+    "drawing": "Telefone de disco."
+  },
+  {
+    "id": 69,
+    "answer": "Urna eleitoral",
+    "category": "Objeto ou elemento histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Contemporânea",
+    "explanation": "Objeto utilizado para recolher votos em processos eleitorais.",
+    "drawing": "Caixa com cédula."
+  },
+  {
+    "id": 70,
+    "answer": "Bateia de garimpo",
+    "category": "Objeto ou elemento histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História de Mato Grosso",
+    "explanation": "Recipiente usado para separar partículas de ouro de sedimentos em cursos d’água.",
+    "drawing": "Bacia, água e pepitas."
+  },
+  {
+    "id": 71,
+    "answer": "Quipu",
+    "category": "Objeto ou elemento histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Antiga",
+    "explanation": "Sistema andino de cordões e nós usado para registrar informações, especialmente numéricas e administrativas.",
+    "drawing": "Cordões coloridos com nós."
+  },
+  {
+    "id": 72,
+    "answer": "Astrolábio",
+    "category": "Objeto ou elemento histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Moderna",
+    "explanation": "Instrumento utilizado para medir a altura dos astros e auxiliar a navegação e a astronomia.",
+    "drawing": "Disco graduado e ponteiro."
+  },
+  {
+    "id": 73,
+    "answer": "Bússola",
+    "category": "Objeto ou elemento histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Moderna",
+    "explanation": "Instrumento de orientação que indica direções a partir do campo magnético terrestre.",
+    "drawing": "Agulha apontando norte."
+  },
+  {
+    "id": 74,
+    "answer": "Prensa de tipos móveis",
+    "category": "Objeto ou elemento histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Moderna",
+    "explanation": "Tecnologia de impressão associada a Gutenberg, que ampliou a circulação de textos na Europa.",
+    "drawing": "Prensa, letras metálicas e papel."
+  },
+  {
+    "id": 75,
+    "answer": "Tear mecânico",
+    "category": "Objeto ou elemento histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Moderna",
+    "explanation": "Máquina que mecanizou etapas da tecelagem durante a industrialização.",
+    "drawing": "Tear, fios e tecido."
+  },
+  {
+    "id": 76,
+    "answer": "Telégrafo",
+    "category": "Objeto ou elemento histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Contemporânea",
+    "explanation": "Sistema de comunicação que transmitia mensagens a distância por sinais elétricos.",
+    "drawing": "Fios, poste e código Morse."
+  },
+  {
+    "id": 77,
+    "answer": "Máscara mortuária de Tutancâmon",
+    "category": "Objeto ou elemento histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Antiga",
+    "explanation": "Objeto funerário encontrado no túmulo do faraó, famoso por seu trabalho em ouro.",
+    "drawing": "Máscara dourada."
+  },
+  {
+    "id": 78,
+    "answer": "Códice maia",
+    "category": "Objeto ou elemento histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Antiga",
+    "explanation": "Livro dobrável de tradição maia, com registros calendáricos, religiosos e astronômicos.",
+    "drawing": "Livro sanfonado com símbolos."
+  },
+  {
+    "id": 79,
+    "answer": "Pilão de mineração",
+    "category": "Objeto ou elemento histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História do Brasil",
+    "explanation": "Equipamento usado para triturar minério nas atividades mineradoras coloniais.",
+    "drawing": "Grande peça de madeira ou pedra e minério."
+  },
+  {
+    "id": 80,
+    "answer": "Monjolo",
+    "category": "Objeto ou elemento histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História de Mato Grosso",
+    "explanation": "Engenho hidráulico tradicional usado para socar grãos, presente em áreas rurais do Centro-Oeste.",
+    "drawing": "Alavanca de madeira movida por água."
+  },
+  {
+    "id": 81,
+    "answer": "Pirâmides de Gizé",
+    "category": "Lugar ou monumento",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Antiga",
+    "explanation": "Complexo funerário do Egito antigo, incluindo a Grande Pirâmide de Quéops.",
+    "drawing": "Três pirâmides e deserto."
+  },
+  {
+    "id": 82,
+    "answer": "Coliseu",
+    "category": "Lugar ou monumento",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Antiga",
+    "explanation": "Anfiteatro de Roma usado para espetáculos públicos no período imperial.",
+    "drawing": "Anfiteatro oval com arcos."
+  },
+  {
+    "id": 83,
+    "answer": "Acrópole de Atenas",
+    "category": "Lugar ou monumento",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Antiga",
+    "explanation": "Conjunto monumental elevado de Atenas, associado a templos como o Partenon.",
+    "drawing": "Colunas e templo no alto."
+  },
+  {
+    "id": 84,
+    "answer": "Muralha da China",
+    "category": "Lugar ou monumento",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Medieval",
+    "explanation": "Conjunto de fortificações construídas e ampliadas em diferentes períodos para defesa e controle territorial.",
+    "drawing": "Muralha sinuosa sobre montanhas."
+  },
+  {
+    "id": 85,
+    "answer": "Stonehenge",
+    "category": "Lugar ou monumento",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Antiga",
+    "explanation": "Monumento pré-histórico de pedras na atual Inglaterra, com funções e usos debatidos por pesquisadores.",
+    "drawing": "Círculo de pedras."
+  },
+  {
+    "id": 86,
+    "answer": "Taj Mahal",
+    "category": "Lugar ou monumento",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Moderna",
+    "explanation": "Mausoléu construído no século XVII em Agra, na Índia, por ordem do imperador Shah Jahan.",
+    "drawing": "Cúpula e minaretes."
+  },
+  {
+    "id": 87,
+    "answer": "Brasília",
+    "category": "Lugar ou monumento",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História do Brasil",
+    "explanation": "Capital federal inaugurada em 1960, planejada e construída durante o governo Juscelino Kubitschek.",
+    "drawing": "Avião de concreto, Congresso e catedral."
+  },
+  {
+    "id": 88,
+    "answer": "Serra da Barriga",
+    "category": "Lugar ou monumento",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História do Brasil",
+    "explanation": "Local em Alagoas associado à história do Quilombo dos Palmares.",
+    "drawing": "Serra, mata e mocambos."
+  },
+  {
+    "id": 89,
+    "answer": "Cuiabá antiga",
+    "category": "Lugar ou monumento",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História de Mato Grosso",
+    "explanation": "Núcleo urbano formado no contexto da mineração aurífera no início do século XVIII.",
+    "drawing": "Igreja colonial, rio e casas antigas."
+  },
+  {
+    "id": 90,
+    "answer": "Forte Coimbra",
+    "category": "Lugar ou monumento",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História de Mato Grosso",
+    "explanation": "Fortificação militar construída no século XVIII às margens do rio Paraguai, em área estratégica de fronteira.",
+    "drawing": "Forte, canhões e rio."
+  },
+  {
+    "id": 91,
+    "answer": "Tombuctu",
+    "category": "Lugar ou monumento",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História da África",
+    "explanation": "Cidade do Mali histórico, importante centro de comércio, ensino islâmico e produção manuscrita.",
+    "drawing": "Mesquita de barro e manuscritos."
+  },
+  {
+    "id": 92,
+    "answer": "Grande Zimbábue",
+    "category": "Lugar ou monumento",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História da África",
+    "explanation": "Ruínas de um importante centro político e comercial da África Austral, com arquitetura de pedra.",
+    "drawing": "Muralhas de pedra."
+  },
+  {
+    "id": 93,
+    "answer": "Machu Picchu",
+    "category": "Lugar ou monumento",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Antiga",
+    "explanation": "Sítio arqueológico inca situado nos Andes, no atual Peru.",
+    "drawing": "Terraços, montanhas e construções de pedra."
+  },
+  {
+    "id": 94,
+    "answer": "Tenochtitlán",
+    "category": "Lugar ou monumento",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Antiga",
+    "explanation": "Capital mexica construída em ilhas do lago Texcoco, no atual México.",
+    "drawing": "Cidade lacustre, templos e canoas."
+  },
+  {
+    "id": 95,
+    "answer": "Constantinopla",
+    "category": "Lugar ou monumento",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Medieval",
+    "explanation": "Capital do Império Bizantino, conquistada pelos otomanos em 1453.",
+    "drawing": "Muralhas, cúpula e navios."
+  },
+  {
+    "id": 96,
+    "answer": "Versalhes",
+    "category": "Lugar ou monumento",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Moderna",
+    "explanation": "Palácio associado à monarquia francesa e à representação do poder absolutista.",
+    "drawing": "Palácio, jardins e espelhos."
+  },
+  {
+    "id": 97,
+    "answer": "Bastilha",
+    "category": "Lugar ou monumento",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Moderna",
+    "explanation": "Fortaleza-prisão de Paris tomada em 14 de julho de 1789, símbolo da Revolução Francesa.",
+    "drawing": "Fortaleza e multidão."
+  },
+  {
+    "id": 98,
+    "answer": "Ouro Preto",
+    "category": "Lugar ou monumento",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História do Brasil",
+    "explanation": "Cidade mineira marcada pela mineração colonial e pela arquitetura barroca.",
+    "drawing": "Igrejas, ladeiras e montanhas."
+  },
+  {
+    "id": 99,
+    "answer": "Vila Bela da Santíssima Trindade",
+    "category": "Lugar ou monumento",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História de Mato Grosso",
+    "explanation": "Primeira capital da capitania de Mato Grosso, fundada em 1752.",
+    "drawing": "Praça colonial, igreja e rio Guaporé."
+  },
+  {
+    "id": 100,
+    "answer": "Parque Nacional da Chapada dos Guimarães",
+    "category": "Lugar ou monumento",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História de Mato Grosso",
+    "explanation": "Área de paisagens de cerrado e formações rochosas em Mato Grosso; permite discutir ocupação e patrimônio natural.",
+    "drawing": "Cachoeira, paredões e cerrado."
+  },
+  {
+    "id": 101,
+    "answer": "Democracia",
+    "category": "Conceito histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Antiga",
+    "explanation": "Forma de organização política em que a participação dos cidadãos influencia decisões coletivas; teve experiências distintas na história.",
+    "drawing": "Assembleia e votação."
+  },
+  {
+    "id": 102,
+    "answer": "Escravidão",
+    "category": "Conceito histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História do Brasil",
+    "explanation": "Sistema de exploração no qual pessoas são submetidas à condição de propriedade ou controle coercitivo de outras.",
+    "drawing": "Correntes e figura humana."
+  },
+  {
+    "id": 103,
+    "answer": "Feudalismo",
+    "category": "Conceito histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Medieval",
+    "explanation": "Conceito usado para interpretar relações de poder, terra, dependência e obrigações na Europa medieval.",
+    "drawing": "Castelo, campo e camponês."
+  },
+  {
+    "id": 104,
+    "answer": "Monarquia",
+    "category": "Conceito histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Geral",
+    "explanation": "Forma de governo em que a chefia do Estado é exercida por um monarca, geralmente de modo hereditário.",
+    "drawing": "Coroa e trono."
+  },
+  {
+    "id": 105,
+    "answer": "Colonização",
+    "category": "Conceito histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Moderna",
+    "explanation": "Processo de domínio e ocupação de territórios por uma potência externa, com exploração e reorganização de sociedades.",
+    "drawing": "Navio, bandeira e território."
+  },
+  {
+    "id": 106,
+    "answer": "Comércio",
+    "category": "Conceito histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Geral",
+    "explanation": "Troca de bens e serviços entre pessoas e sociedades, em diferentes escalas e épocas.",
+    "drawing": "Balança, moedas e mercadorias."
+  },
+  {
+    "id": 107,
+    "answer": "Imprensa",
+    "category": "Conceito histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Moderna",
+    "explanation": "Meios e práticas de reprodução e circulação de textos, transformados pela tipografia de tipos móveis na Europa.",
+    "drawing": "Prensa e folhas impressas."
+  },
+  {
+    "id": 108,
+    "answer": "Navegação",
+    "category": "Conceito histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Moderna",
+    "explanation": "Deslocamento por rios, mares e oceanos, apoiado em embarcações e conhecimentos técnicos.",
+    "drawing": "Navio, bússola e ondas."
+  },
+  {
+    "id": 109,
+    "answer": "Urbanização",
+    "category": "Conceito histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Contemporânea",
+    "explanation": "Crescimento das cidades e da população urbana, acompanhado por transformações sociais e econômicas.",
+    "drawing": "Prédios, casas e ruas."
+  },
+  {
+    "id": 110,
+    "answer": "Nacionalismo",
+    "category": "Conceito histórico",
+    "level": "Fácil",
+    "points": 1,
+    "theme": "História Contemporânea",
+    "explanation": "Ideologia que atribui centralidade à nação e à identificação coletiva com ela.",
+    "drawing": "Bandeira e multidão."
+  },
+  {
+    "id": 111,
+    "answer": "Mercantilismo",
+    "category": "Conceito histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Moderna",
+    "explanation": "Conjunto de práticas e ideias econômicas associadas ao fortalecimento dos Estados europeus na época moderna.",
+    "drawing": "Balança comercial, moedas e navios."
+  },
+  {
+    "id": 112,
+    "answer": "Absolutismo",
+    "category": "Conceito histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Moderna",
+    "explanation": "Modelo de monarquia em que o soberano concentra amplos poderes, embora limitado por condições históricas concretas.",
+    "drawing": "Rei em trono e cetro."
+  },
+  {
+    "id": 113,
+    "answer": "Humanismo",
+    "category": "Conceito histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Moderna",
+    "explanation": "Movimento intelectual renascentista que valorizou estudos clássicos e a reflexão sobre a experiência humana.",
+    "drawing": "Livro, pena e figura humana."
+  },
+  {
+    "id": 114,
+    "answer": "Renascimento",
+    "category": "Conceito histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Moderna",
+    "explanation": "Movimento cultural europeu, entre outros espaços, que retomou referências clássicas e inovou nas artes e nos saberes.",
+    "drawing": "Pintura, perspectiva e escultura."
+  },
+  {
+    "id": 115,
+    "answer": "Reforma agrária",
+    "category": "Conceito histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Contemporânea",
+    "explanation": "Política de redistribuição ou reorganização da propriedade e do uso da terra.",
+    "drawing": "Campo dividido em lotes."
+  },
+  {
+    "id": 116,
+    "answer": "Imperialismo",
+    "category": "Conceito histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História Contemporânea",
+    "explanation": "Política de expansão do poder de Estados sobre outros territórios, por controle político, econômico ou militar.",
+    "drawing": "Mapa, tentáculos e bandeiras."
+  },
+  {
+    "id": 117,
+    "answer": "Apartheid",
+    "category": "Conceito histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História da África",
+    "explanation": "Sistema institucional de segregação racial implantado na África do Sul entre 1948 e o início da década de 1990.",
+    "drawing": "Placas separando espaços e barreira."
+  },
+  {
+    "id": 118,
+    "answer": "Pan-africanismo",
+    "category": "Conceito histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História da África",
+    "explanation": "Movimento intelectual e político que defende solidariedade e articulação entre povos africanos e da diáspora.",
+    "drawing": "Mapa da África e mãos unidas."
+  },
+  {
+    "id": 119,
+    "answer": "Cangaço",
+    "category": "Conceito histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História do Brasil",
+    "explanation": "Fenômeno social e armado do sertão nordestino, relacionado a conflitos, desigualdades e formas de poder local.",
+    "drawing": "Chapéu de couro e sertão."
+  },
+  {
+    "id": 120,
+    "answer": "Coronelismo",
+    "category": "Conceito histórico",
+    "level": "Médio",
+    "points": 2,
+    "theme": "História do Brasil",
+    "explanation": "Forma de poder local da Primeira República, baseada em redes de dependência, clientelismo e controle político.",
+    "drawing": "Coronel, curral eleitoral e urna."
+  }
+]
