@@ -16,5 +16,10 @@ Os cenários abaixo ainda precisam ser executados no Emulator Suite antes de int
 12. Chamar `checkAdminAccess` sem claim administrativa: deve retornar `authorized: false`.
 13. Chamar `checkAdminAccess` com claim `admin: true` e e-mail não verificado: deve retornar `authorized: false`.
 14. Chamar `checkAdminAccess` com claim `admin: true` e e-mail verificado: deve retornar `authorized: true`.
+15. Tentar entrar em uma sala cujo nó `meta` não existe: deve falhar com `not-found`.
+16. Tentar entrar em sala com `meta.hostUid` ausente ou inválido: deve falhar com `failed-precondition`.
+17. Tentar entrar como o próprio UID do professor: deve falhar com `failed-precondition`.
+18. Disputar simultaneamente a vaga com dois UIDs diferentes: exatamente um deve reservar a vaga; o outro deve receber `already-exists`.
+19. Repetir a entrada com o mesmo UID já reservado: deve ser idempotente e retornar sucesso.
 
-**Estado:** casos especificados, ainda não executados. Não considerar o backend homologado até registrar os resultados reais.
+**Estado:** casos especificados, ainda não executados. O teste de reserva foi ampliado para validar atomicamente a existência da sala, o UID do professor e a exclusividade da vaga. Não considerar o backend homologado até registrar os resultados reais.
