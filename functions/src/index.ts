@@ -107,19 +107,35 @@ export const claimPlayerSeat = onCall(async (request) => {
   }
 
   const metaRef = db.ref(`rooms/${code}/meta`);
-  const roomSnapshot = await db.ref(`rooms/${code}`).get();
-  if (!roomSnapshot.exists()) throw new HttpsError("not-found", "Sala não encontrada.");
+  const result = await metaRef.transaction((current) => {
+    if (current === null || typeof current !== "object") return;
+    const meta = current as Record<string, unknown>;
 
-  const hostUid = roomSnapshot.child("meta/hostUid").val();
-  if (hostUid === uid) throw new HttpsError("failed-precondition", "O professor não pode ocupar a vaga de representante.");
+    // Validate room ownership and reserve the seat atomically in the same transaction.
+    if (typeof meta.hostUid !== "string" || !meta.hostUid) return;
+    if (meta.hostUid === uid) return;
+    if (meta.playerUid !== null && meta.playerUid !== uid) return;
 
-  const result = await metaRef.child("playerUid").transaction((current) => {
-    if (current === null || current === uid) return uid;
-    return;
+    return { ...meta, playerUid: uid };
   }, undefined, false);
 
-  if (!result.committed || result.snapshot.val() !== uid) {
+  if (!result.committed) {
+    const snapshot = result.snapshot.val() as Record<string, unknown> | null;
+    if (snapshot === null) {
+      throw new HttpsError("not-found", "Sala não encontrada.");
+    }
+    if (snapshot.hostUid === uid) {
+      throw new HttpsError("failed-precondition", "O professor não pode ocupar a vaga de representante.");
+    }
+    if (typeof snapshot.hostUid !== "string" || !snapshot.hostUid) {
+      throw new HttpsError("failed-precondition", "A sala não possui um professor responsável válido.");
+    }
     throw new HttpsError("already-exists", "Esta sala já possui um representante conectado.");
+  }
+
+  const committedMeta = result.snapshot.val() as Record<string, unknown> | null;
+  if (committedMeta?.playerUid !== uid) {
+    throw new HttpsError("aborted", "Não foi possível confirmar a reserva da vaga. Tente novamente.");
   }
   return { roomCode: code, joined: true };
 });
