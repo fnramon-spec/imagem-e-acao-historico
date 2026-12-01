@@ -32,7 +32,7 @@ No diretório `functions`:
 
 ```powershell
 npm install
-npm run build
+npm test
 ```
 
 Na raiz do projeto, com Firebase CLI instalado:
@@ -42,6 +42,10 @@ firebase emulators:start --only auth,database,functions
 ```
 
 O projeto de demonstração deve ser selecionado explicitamente com o identificador `demo-imagem-acao-historico` (por exemplo, via `--project demo-imagem-acao-historico`). Não configure alias para o projeto de produção nesta fase.
+
+## Testes automatizados
+
+O comando `npm test` compila o TypeScript e executa testes unitários de validação de equipes, duração e código de sala. Esses testes não substituem os testes de integração com Auth, Realtime Database e Functions Emulator; os cenários de `TEST_PLAN.md` continuam pendentes.
 
 ## Limitações intencionais desta etapa
 
