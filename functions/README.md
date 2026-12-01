@@ -45,7 +45,7 @@ O projeto de demonstração deve ser selecionado explicitamente com o identifica
 
 ## Testes automatizados
 
-O comando `npm test` compila o TypeScript e executa testes unitários de validação de equipes, duração e código de sala. Esses testes não substituem os testes de integração com Auth, Realtime Database e Functions Emulator; os cenários de `TEST_PLAN.md` continuam pendentes.
+O comando `npm test` compila o TypeScript e executa testes unitários de validação de equipes, duração e código de sala. O comando `npm run test:integration` executa testes de integração contra Auth e Functions Emulator; rode-o dentro do Emulator Suite. O workflow do GitHub executa ambos em um projeto `demo-` isolado. A cobertura de integração atual não substitui a revisão de regras e a homologação completa descrita em `TEST_PLAN.md`.
 
 ## Limitações intencionais desta etapa
 
