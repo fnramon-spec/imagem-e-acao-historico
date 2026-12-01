@@ -1,20 +1,20 @@
 import { randomBytes } from "node:crypto";
 import { initializeApp } from "firebase-admin/app";
 import { getDatabase, ServerValue } from "firebase-admin/database";
-import { HttpsError, onCall } from "firebase-functions/v2/https";
+import { HttpsError, onCall, type CallableRequest } from "firebase-functions/v2/https";
 
 initializeApp();
 const db = getDatabase();
 
 type Team = { name: string; score: number };
 
-function requireAuth(request: Parameters<Parameters<typeof onCall>[0]>[0]): string {
+function requireAuth(request: CallableRequest<unknown>): string {
   const uid = request.auth?.uid;
   if (!uid) throw new HttpsError("unauthenticated", "Faça login para continuar.");
   return uid;
 }
 
-function requireAdmin(request: Parameters<Parameters<typeof onCall>[0]>[0]): string {
+function requireAdmin(request: CallableRequest<unknown>): string {
   const uid = requireAuth(request);
   const token = request.auth?.token;
   if (token?.admin !== true) {
@@ -55,7 +55,7 @@ function newRoomCode(): string {
  */
 export const createRoom = onCall(async (request) => {
   const uid = requireAuth(request);
-  const data = request.data ?? {};
+  const data = (request.data ?? {}) as Record<string, unknown>;
   const teams = normalizeTeams(data.teams);
   const seconds = Number(data.seconds);
   if (!Number.isInteger(seconds) || seconds < 30 || seconds > 300) {
@@ -95,8 +95,9 @@ export const createRoom = onCall(async (request) => {
 /** Atomically reserves the single representative seat for an authenticated user. */
 export const claimPlayerSeat = onCall(async (request) => {
   const uid = requireAuth(request);
-  const code = typeof request.data?.roomCode === "string"
-    ? request.data.roomCode.trim().toUpperCase()
+  const data = (request.data ?? {}) as Record<string, unknown>;
+  const code = typeof data.roomCode === "string"
+    ? data.roomCode.trim().toUpperCase()
     : "";
   if (!/^[A-HJ-NP-Z2-9]{6}$/.test(code)) {
     throw new HttpsError("invalid-argument", "Código de sala inválido.");
