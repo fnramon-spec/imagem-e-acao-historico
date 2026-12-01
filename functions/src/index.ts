@@ -57,7 +57,7 @@ function newRoomCode(): string {
  * current client. This endpoint does not expose or select any card content.
  */
 export const createRoom = onCall(async (request) => {
-  const uid = requireAuth(request);
+  const uid = requireAdmin(request);
   const data = (request.data ?? {}) as Record<string, unknown>;
   const teams = normalizeTeams(data.teams);
   const seconds = Number(data.seconds);
