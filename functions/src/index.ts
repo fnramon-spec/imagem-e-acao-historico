@@ -4,6 +4,10 @@ import { getDatabase, ServerValue } from "firebase-admin/database";
 import { HttpsError, onCall, type CallableRequest } from "firebase-functions/v2/https";
 import { normalizeRoomCode, normalizeTeams, validateSeconds } from "./validation.js";
 
+if (process.env.FUNCTIONS_EMULATOR === "true") {
+  process.env.FIREBASE_DATABASE_EMULATOR_HOST ??= "127.0.0.1:9000";
+}
+
 initializeApp({
   databaseURL: process.env.DATABASE_URL
     ?? `https://${process.env.GCLOUD_PROJECT ?? "demo-imagem-acao-historico"}-default-rtdb.firebaseio.com`
