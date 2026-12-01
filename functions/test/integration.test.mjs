@@ -7,6 +7,7 @@ const projectId = process.env.GCLOUD_PROJECT || "demo-imagem-acao-historico";
 const region = "us-central1";
 const functionsBase = `http://127.0.0.1:5001/${projectId}/${region}`;
 const authBase = "http://127.0.0.1:9099/identitytoolkit.googleapis.com/v1";
+const databaseBase = "http://127.0.0.1:9000";
 process.env.FIREBASE_AUTH_EMULATOR_HOST = "127.0.0.1:9099";
 const adminApp = initializeApp({ projectId }, "integration-tests");
 const adminAuth = getAuth(adminApp);
@@ -60,6 +61,7 @@ let host;
 let playerOne;
 let playerTwo;
 let roomCode;
+let playerWinner;
 
 before(async () => {
   const stamp = `${Date.now()}-${Math.random().toString(16).slice(2)}`;
@@ -78,6 +80,9 @@ test("createRoom exige autenticação e claim administrativa verificada", async 
   assert.equal(result.response.ok, true, JSON.stringify(result.payload));
   roomCode = result.payload.result.roomCode;
   assert.match(roomCode, /^[A-HJ-NP-Z2-9]{6}$/);
+  const storedRoom = await fetch(`${databaseBase}/rooms/${roomCode}.json?ns=${projectId}`).then(response => response.json());
+  assert.ok(storedRoom, `A sala ${roomCode} deve estar persistida no namespace ${projectId}`);
+  assert.equal(storedRoom.meta.hostUid, admin.localId ?? admin.uid);
 });
 
 test("createRoom rejeita payload inválido", async () => {
@@ -94,16 +99,15 @@ test("claimPlayerSeat trata sala inexistente, professor e reserva concorrente", 
     callFunction("claimPlayerSeat", playerTwo.idToken, { roomCode })
   ]);
   assert.equal(results.filter(item => item.response.ok).length, 1, JSON.stringify(results.map(x => x.payload)));
+  const winnerIndex = results.findIndex(item => item.response.ok);
+  playerWinner = winnerIndex === 0 ? playerOne : playerTwo;
   assert.equal(results.filter(item => item.payload.error?.status === "ALREADY_EXISTS").length, 1,
     JSON.stringify(results.map(x => x.payload)));
 });
 
 test("claimPlayerSeat é idempotente para o UID que já reservou a vaga", async () => {
-  const first = await callFunction("claimPlayerSeat", playerOne.idToken, { roomCode });
-  const second = await callFunction("claimPlayerSeat", playerTwo.idToken, { roomCode });
-  const winner = first.response.ok ? playerOne : second.response.ok ? playerTwo : null;
-  assert.ok(winner, "Uma das contas deveria ter reservado a vaga");
-  const repeated = await callFunction("claimPlayerSeat", winner.idToken, { roomCode });
+  assert.ok(playerWinner, "O teste de concorrência deve ter identificado o vencedor");
+  const repeated = await callFunction("claimPlayerSeat", playerWinner.idToken, { roomCode });
   assert.equal(repeated.response.ok, true, JSON.stringify(repeated.payload));
 });
 
