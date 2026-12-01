@@ -31,3 +31,5 @@ jobs:
         run: npm install
       - name: Build and run unit tests
         run: npm test
+      - name: Run Firebase Emulator integration tests
+        run: cd .. && npx --yes firebase-tools@14 emulators:exec --project demo-imagem-acao-historico --only auth,database,functions "cd functions && npm run test:integration"
