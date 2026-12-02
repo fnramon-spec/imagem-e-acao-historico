@@ -4,13 +4,18 @@ import { getDatabase, ServerValue } from "firebase-admin/database";
 import { HttpsError, onCall, type CallableRequest } from "firebase-functions/v2/https";
 import { normalizeRoomCode, normalizeTeams, validateSeconds } from "./validation.js";
 
-if (process.env.FUNCTIONS_EMULATOR === "true") {
+const projectId = process.env.GCLOUD_PROJECT ?? "demo-imagem-acao-historico";
+const isEmulator = process.env.FUNCTIONS_EMULATOR === "true";
+
+if (isEmulator) {
   process.env.FIREBASE_DATABASE_EMULATOR_HOST ??= "127.0.0.1:9000";
 }
 
 initializeApp({
-  databaseURL: process.env.DATABASE_URL
-    ?? `https://${process.env.GCLOUD_PROJECT ?? "demo-imagem-acao-historico"}-default-rtdb.firebaseio.com`
+  databaseURL: isEmulator
+    ? `http://127.0.0.1:9000?ns=${projectId}`
+    : process.env.DATABASE_URL
+      ?? `https://${projectId}-default-rtdb.firebaseio.com`
 });
 const db = getDatabase();
 
@@ -100,7 +105,7 @@ export const claimPlayerSeat = onCall(async (request) => {
     // Validate room ownership and reserve the seat atomically in the same transaction.
     if (typeof meta.hostUid !== "string" || !meta.hostUid) return;
     if (meta.hostUid === uid) return;
-    if (meta.playerUid !== null && meta.playerUid !== uid) return;
+    if (meta.playerUid != null && meta.playerUid !== uid) return;
 
     return { ...meta, playerUid: uid };
   }, undefined, false);
