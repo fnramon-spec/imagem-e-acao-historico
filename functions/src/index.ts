@@ -12,8 +12,11 @@ if (isEmulator) {
 }
 
 initializeApp({
+  // The Admin SDK derives the emulator namespace from this URL when
+  // FIREBASE_DATABASE_EMULATOR_HOST is set. Use the legacy project namespace
+  // expected by the integration tests and their REST API requests.
   databaseURL: isEmulator
-    ? `http://127.0.0.1:9000?ns=${projectId}`
+    ? `https://${projectId}.firebaseio.com`
     : process.env.DATABASE_URL
       ?? `https://${projectId}-default-rtdb.firebaseio.com`
 });
