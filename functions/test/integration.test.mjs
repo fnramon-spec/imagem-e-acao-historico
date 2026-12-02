@@ -2,6 +2,7 @@ import test, { before, after } from "node:test";
 import assert from "node:assert/strict";
 import { initializeApp } from "firebase-admin/app";
 import { getAuth } from "firebase-admin/auth";
+import { getDatabase } from "firebase-admin/database";
 
 const projectId = process.env.GCLOUD_PROJECT || "demo-imagem-acao-historico";
 const region = "us-central1";
@@ -9,8 +10,10 @@ const functionsBase = `http://127.0.0.1:5001/${projectId}/${region}`;
 const authBase = "http://127.0.0.1:9099/identitytoolkit.googleapis.com/v1";
 const databaseBase = "http://127.0.0.1:9000";
 process.env.FIREBASE_AUTH_EMULATOR_HOST = "127.0.0.1:9099";
-const adminApp = initializeApp({ projectId }, "integration-tests");
+process.env.FIREBASE_DATABASE_EMULATOR_HOST = "127.0.0.1:9000";
+const adminApp = initializeApp({ projectId, databaseURL: `https://${projectId}.firebaseio.com` }, "integration-tests");
 const adminAuth = getAuth(adminApp);
+const adminDb = getDatabase(adminApp);
 
 async function authRequest(path, body) {
   const response = await fetch(`${authBase}/${path}?key=fake-api-key`, {
@@ -83,6 +86,15 @@ test("createRoom exige autenticação e claim administrativa verificada", async 
   const storedRoom = await fetch(`${databaseBase}/rooms/${roomCode}.json?ns=${projectId}`).then(response => response.json());
   assert.ok(storedRoom, `A sala ${roomCode} deve estar persistida no namespace ${projectId}`);
   assert.equal(storedRoom.meta.hostUid, admin.localId ?? admin.uid);
+
+  // Diagnose path/namespace discrepancies before testing the transaction.
+  const storedMetaRest = await fetch(`${databaseBase}/rooms/${roomCode}/meta.json?ns=${projectId}`).then(response => response.json());
+  const storedMetaAdmin = (await adminDb.ref(`rooms/${roomCode}/meta`).get()).val();
+  assert.ok(storedMetaRest, `REST não encontrou rooms/${roomCode}/meta no namespace ${projectId}: ${JSON.stringify(storedMetaRest)}`);
+  assert.ok(storedMetaAdmin, `Admin SDK não encontrou rooms/${roomCode}/meta; REST retornou: ${JSON.stringify(storedMetaRest)}`);
+  assert.equal(storedMetaRest.hostUid, storedRoom.meta.hostUid, "REST da meta diverge da sala completa");
+  assert.equal(storedMetaAdmin.hostUid, storedRoom.meta.hostUid, "Admin SDK e REST divergem na meta");
+  console.log("Diagnóstico da sala:", JSON.stringify({ roomCode, projectId, restMeta: storedMetaRest, adminMeta: storedMetaAdmin }));
 });
 
 test("createRoom rejeita payload inválido", async () => {
