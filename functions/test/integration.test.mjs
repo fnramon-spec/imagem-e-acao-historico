@@ -1,6 +1,6 @@
 import test, { before, after } from "node:test";
 import assert from "node:assert/strict";
-import { initializeApp } from "firebase-admin/app";
+import { initializeApp, deleteApp } from "firebase-admin/app";
 import { getAuth } from "firebase-admin/auth";
 import { getDatabase } from "firebase-admin/database";
 
@@ -14,6 +14,10 @@ process.env.FIREBASE_DATABASE_EMULATOR_HOST = "127.0.0.1:9000";
 const adminApp = initializeApp({ projectId, databaseURL: `https://${projectId}.firebaseio.com` }, "integration-tests");
 const adminAuth = getAuth(adminApp);
 const adminDb = getDatabase(adminApp);
+
+after(async () => {
+  await deleteApp(adminApp);
+});
 
 async function authRequest(path, body) {
   const response = await fetch(`${authBase}/${path}?key=fake-api-key`, {
